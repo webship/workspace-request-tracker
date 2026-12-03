@@ -1,0 +1,128 @@
+{
+ "AdminCc": [],
+ "Cc": [
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/user/owner",
+   "id": "owner",
+   "type": "user"
+  }
+ ],
+ "Created": "2026-12-03T20:50:56Z",
+ "Creator": {
+  "_url": "http://127.0.0.1:18081/REST/2.0/user/requester",
+  "id": "requester",
+  "type": "user"
+ },
+ "CustomFields": [
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/customfield/2",
+   "id": "2",
+   "name": "Area",
+   "type": "customfield",
+   "values": [
+    "Interface"
+   ]
+  }
+ ],
+ "Due": "1970-01-01T00:00:00Z",
+ "EffectiveId": {
+  "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1",
+  "id": "1",
+  "type": "ticket"
+ },
+ "FinalPriority": "0",
+ "InitialPriority": "0",
+ "LastUpdated": "2026-12-03T20:50:59Z",
+ "LastUpdatedBy": {
+  "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+  "id": "developer",
+  "type": "user"
+ },
+ "Owner": {
+  "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+  "id": "developer",
+  "type": "user"
+ },
+ "Priority": "0",
+ "Queue": {
+  "_url": "http://127.0.0.1:18081/REST/2.0/queue/3",
+  "id": "3",
+  "type": "queue"
+ },
+ "Requestor": [
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/user/requester",
+   "id": "requester",
+   "type": "user"
+  }
+ ],
+ "Resolved": "1970-01-01T00:00:00Z",
+ "Started": "2026-12-03T20:50:57Z",
+ "Starts": "1970-01-01T00:00:00Z",
+ "Status": "open",
+ "Subject": "The login page does not keep the user name",
+ "TimeEstimated": "0",
+ "TimeLeft": "0",
+ "TimeWorked": "0",
+ "Told": "2026-12-03T20:50:57Z",
+ "TotalTimeWorked": "0",
+ "Type": "ticket",
+ "_hyperlinks": [
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1",
+   "id": "1",
+   "ref": "self",
+   "type": "ticket"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/5",
+   "id": "5",
+   "ref": "referred-to-by",
+   "type": "ticket"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/customfield/2",
+   "id": "2",
+   "name": "Area",
+   "ref": "customfield",
+   "type": "customfield"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1/history",
+   "ref": "history"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1/correspond",
+   "ref": "correspond"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1/comment",
+   "ref": "comment"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1/comment",
+   "from": "open",
+   "label": "Stall",
+   "ref": "lifecycle",
+   "to": "stalled",
+   "update": "Comment"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1/comment",
+   "from": "open",
+   "label": "Resolve",
+   "ref": "lifecycle",
+   "to": "resolved",
+   "update": "Comment"
+  },
+  {
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1/correspond",
+   "from": "open",
+   "label": "Reject",
+   "ref": "lifecycle",
+   "to": "rejected",
+   "update": "Respond"
+  }
+ ],
+ "id": 1
+}

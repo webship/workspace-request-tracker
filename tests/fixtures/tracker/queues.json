@@ -1,0 +1,23 @@
+{
+ "count": 2,
+ "items": [
+  {
+   "Description": "Only the owners and developers of Webship site see this queue.",
+   "Name": "Webship private",
+   "_url": "http://127.0.0.1:18081/REST/2.0/queue/4",
+   "id": "4",
+   "type": "queue"
+  },
+  {
+   "Description": "The queue the scenarios work in.",
+   "Name": "Webship site",
+   "_url": "http://127.0.0.1:18081/REST/2.0/queue/3",
+   "id": "3",
+   "type": "queue"
+  }
+ ],
+ "page": 1,
+ "pages": null,
+ "per_page": 20,
+ "total": null
+}

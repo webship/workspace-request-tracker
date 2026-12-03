@@ -1,0 +1,34 @@
+# Request Tracker — core/config/plugin.request-tracker.settings.yml
+#
+# The Request Tracker (RT) the dashboard reads tickets from: a site the builder made (https://<name>.ddev.site), or your
+# own. The user name and the auth token are an account's there, so the dashboard acts as that person:
+# `cmd-tools-request-tracker-cli.sh <site> --connect <login>` makes the token with RT's own code. The token goes in the
+# Authorization header of each REST2 request, never in a URL or on a command line, and is never printed.
+# The Request Tracker address, without a trailing slash.
+url: CHANGE_ME
+# The user name of the account the dashboard reads (and, with writes on, writes) as.
+login: CHANGE_ME
+# An auth token of that account (Logged in as … → Settings → Auth Tokens on your own RT).
+token: CHANGE_ME
+# The tickets as work items (the tracker family). See @webship.co/workspace-tracker for every key.
+# Writes to Request Tracker: replies, comments, statuses, owners, new tickets. Off by default.
+allow_writes: false
+# Author sessions at once.
+max_agents: 1
+# The queue a workspace project works against when it remembers none: its name (Webship site).
+default_scope: ""
+# The queues (their names) the list may be switched to; empty is any queue the account may see.
+scopes: []
+# branch: a new branch in the project; worktree: a git worktree outside the workspace folders.
+work_in: branch
+# required: Claude Code's sandbox for the author session, and no session without it; off: a person's choice.
+sandbox: required
+# Domains the sandbox allows (the project's package registries).
+network_domains: []
+# WebFetch and WebSearch in the author session.
+allow_web: false
+# The replies and comments a snapshot keeps: members (the queue's owners and developers, and SuperUsers), all, none.
+comments_from: members
+# A ticket from someone who does not work the queue (a requester, who may be anyone with an account): analyze (work it
+# only after a confirmation that names its author) or refuse.
+outsider_items: analyze

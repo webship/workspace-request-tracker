@@ -1,0 +1,121 @@
+{
+  "name": "@webship.co/workspace-request-tracker",
+  "version": "1.0.0",
+  "description": "Request Tracker (RT) for Webship Workspace: the builder (`cmd-request-tracker-project.sh`, a site of the open-source ticket tracking system from its code at a pinned commit, in an image the plugin builds once per container engine, on the project's own MariaDB, in containers: DDEV by default, Docker Compose, Podman and Kubernetes too, with the default accounts in their groups, sample queues and their tickets) and its tool in every sites folder, the Request Tracker step pack wired into the testing setup, the tickets of an RT as work items of the tracker family (list, read, analyze, and do the work with the workspace's AI CLI on a branch; replies, comments, statuses, owners and new tickets after a person's click, writes off by default, over REST2 with the auth token in a header), and its AI items in their folders.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-request-tracker.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "config",
+    "features",
+    "scripts",
+    "testing",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "workspacePlugin": {
+    "name": "request-tracker",
+    "label": "Request Tracker",
+    "summary": "A builder for Request Tracker sites with sample queues and their tickets; its tickets as work items",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "typeActions": {
+      "request-tracker": [
+        "sites",
+        "code"
+      ]
+    },
+    "settingsFile": "plugin.request-tracker.settings.yml",
+    "settingsTemplate": "config/plugin.request-tracker.settings.yml",
+    "labels": "config/settings.labels.yml",
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-request-tracker-project.sh",
+        "commands/cmd-tools-request-tracker-cli.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-request-tracker.sh"
+      ],
+      "args": [
+        "scripts/args/arg-request-tracker.sh",
+        "scripts/args/arg-request-tracker-cli.sh"
+      ],
+      "machine": [
+        "scripts/docker-compose.request-tracker.yaml",
+        "scripts/request-tracker.Dockerfile",
+        "scripts/request-tracker-site.pl",
+        "scripts/request-tracker-serve.sh",
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/request-tracker-site-builder.md",
+        "ai/agents/request-tracker-tester.md",
+        "ai/agents/request-tracker-issue-worker.md"
+      ],
+      "skills": [
+        "ai/skills/request-tracker-scenarios"
+      ],
+      "commands": [
+        "ai/commands/request-tracker-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/request-tracker-build-and-test.md",
+        "ai/prompts/request-tracker-issue-to-branch.md"
+      ]
+    },
+    "features": [
+      "features/request-tracker.feature",
+      "features/request-tracker-runtimes.feature"
+    ],
+    "featuresSite": "cmd-request-tracker-project.sh ci-request-tracker --install --add-users --sample-content --runtime docker"
+  },
+  "dependencies": {
+    "@webship.co/workspace-tracker": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.11",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

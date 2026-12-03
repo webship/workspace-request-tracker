@@ -1,0 +1,60 @@
+# Labels for core/config/plugin.request-tracker.settings.yml, merged into the Settings page.
+url:
+  label: Request Tracker address
+  info: 'The site the dashboard reads tickets from: https://<name>.ddev.site for one the builder made, or your own. No trailing slash.'
+login:
+  label: User name
+  info: 'The user name of the account the dashboard reads (and, with writes on, writes) as.'
+token:
+  label: Auth token
+  info: 'An auth token of that account: Settings → Auth Tokens, or `cmd-tools-request-tracker-cli.sh <site> --connect <login>` for a site the builder made. Sent in the Authorization header, never in a URL. Never printed.'
+allow_writes:
+  label: Writes to Request Tracker (tickets as work items)
+  info: 'Off: the AI works on a branch and nothing leaves this machine. On: you may reply, comment, change a status and the owner, and create a ticket, each a click after a preview, each a line in actions.log.'
+  options:
+    "false": "Off — nothing is written to Request Tracker (default)"
+    "true": "On — each write is your click after a preview"
+max_agents:
+  label: Author sessions at once
+  info: 'How many AI sessions may work tickets at the same time. Each is a whole session in a project.'
+  number: { min: 1, max: 8, step: 1 }
+default_scope:
+  label: Default Request Tracker queue
+  info: 'Its name: the queue a workspace project works against when it remembers none.'
+scopes:
+  label: Request Tracker queues the list may switch to
+  info: 'A list of queue names. Empty is any. Edit it in the Raw YAML tab.'
+work_in:
+  label: Where the AI works
+  info: 'A new branch in the project (a running site shows the change), or a git worktree outside the workspace folders (the project stays as it is).'
+  options:
+    branch: "A branch in the project (default)"
+    worktree: "A worktree outside the workspace folders"
+sandbox:
+  label: Sandbox for the author session
+  info: 'Required: Claude Code''s sandboxed Bash (no network, credentials denied), and no session without it. On Ubuntu 24.04 bubblewrap needs its AppArmor profile (see the tracker''s README). Off: your choice, said in the form.'
+  options:
+    required: "Required (default)"
+    "off": "Off — the session is not sandboxed"
+network_domains:
+  label: Domains the sandbox allows
+  info: 'The package registries the project needs (registry.npmjs.org, repo.packagist.org…). None by default. Edit it in the Raw YAML tab.'
+allow_web:
+  label: Web tools in the author session
+  info: 'WebFetch and WebSearch. Off by default: a link in a ticket is not opened.'
+  options:
+    "false": "Off (default)"
+    "true": "On"
+comments_from:
+  label: Comments the AI reads
+  info: 'Members: only replies and comments by SuperUsers and the accounts that may work the queue (default). All, or none.'
+  options:
+    members: "Administrators and developers (default)"
+    all: "All comments"
+    none: "No comments"
+outsider_items:
+  label: Tickets from outside the queue's workers
+  info: 'Created, or last answered, by someone who does not work the queue (a requester), or whose rights the account may not read. Analyze: analyze only, unless you tick a confirmation that names them. Refuse: analyze only.'
+  options:
+    analyze: "Analyze only, unless confirmed by name (default)"
+    refuse: "Analyze only"
