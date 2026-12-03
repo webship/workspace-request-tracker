@@ -223,6 +223,9 @@ Set(\$WebPort, ${port});
 Set(\$WebPath, '');
 # Redirects to the address above, not to the server's own port in its container.
 Set(\$CanonicalizeRedirectURLs, 1);
+# The session's cookie is marked secure only on https: a browser keeps a secure cookie from plain http on 127.0.0.1
+# alone, not from a cluster node's address.
+Set(\$WebSecureCookies, $( [ "${scheme}" = https ] && echo 1 || echo 0 ));
 Set(\$WebBaseURL, '${scheme}://${host}$( { [ "${port}" = 443 ] && [ "${scheme}" = https ] ; } || { [ "${port}" = 80 ] && [ "${scheme}" = http ] ; } || printf ':%s' "${port}")');
 Set(\$DatabaseType, 'mysql');
 Set(\$DatabaseHost, 'db');

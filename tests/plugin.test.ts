@@ -151,6 +151,9 @@ test('the site\'s settings: the address its checks use, the project\'s database,
   assert.match(r.out, /Set\(\$WebDomain, 'mysite\.ddev\.site'\);/);
   assert.match(r.out, /Set\(\$WebPort, 443\);/);
   assert.match(r.out, /Set\(\$WebBaseURL, 'https:\/\/mysite\.ddev\.site'\);/);
+  assert.match(r.out, /Set\(\$CanonicalizeRedirectURLs, 1\);/);
+  assert.match(r.out, /Set\(\$WebSecureCookies, 1\);/);
+  assert.match(r.out, /Set\(\$CorrespondAddress, 'rt@example\.com'\);/, 'no backslash in RT\'s own address');
   assert.match(r.out, /Set\(\$SendmailArguments, '--host=web --port=1025/);
   assert.match(r.out, /Set\(\$MasonDataDir, '\/var\/www\/html\/workspace-request-tracker\/var\/mason_data'\);/);
   assert.match(r.out, /^600$/m);
@@ -158,6 +161,8 @@ test('the site\'s settings: the address its checks use, the project\'s database,
   assert.match(r.out, /Set\(\$WebPort, 50725\);/);
   assert.match(r.out, /Set\(\$WebBaseURL, 'http:\/\/127\.0\.0\.1:50725'\);/);
   assert.match(r.out, /--host=mail --port=1025/);
+  r = bash('PROJECT_NAME=mysite ; request_tracker_write_site_config "$PWD/p" http://172.24.0.2:30080 kubernetes ; cat p/workspace-request-tracker/RT_SiteConfig.pm');
+  assert.match(r.out, /Set\(\$WebSecureCookies, 0\);/, 'a plain http address of a cluster node keeps its session cookie');
 });
 
 test('RT\'s server: Starlet with three workers of 500 requests each as the project\'s user, after the setup; its DDEV service capped at 1 GB', () => {
