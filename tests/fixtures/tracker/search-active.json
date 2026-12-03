@@ -1,0 +1,129 @@
+{
+ "count": 4,
+ "items": [
+  {
+   "LastUpdated": "2026-12-03T20:55:24Z",
+   "Owner": {
+    "Name": "Nobody",
+    "RealName": "Nobody in particular",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/Nobody",
+    "id": "Nobody",
+    "type": "user"
+   },
+   "Queue": {
+    "Name": "Webship site",
+    "_url": "http://127.0.0.1:18081/REST/2.0/queue/3",
+    "id": "3",
+    "type": "queue"
+   },
+   "Requestor": [
+    {
+     "Name": "developer",
+     "RealName": "Developer Test",
+     "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+     "id": "developer",
+     "type": "user"
+    }
+   ],
+   "Status": "new",
+   "Subject": "Webship test created in the browser",
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/8",
+   "id": "8",
+   "type": "ticket"
+  },
+  {
+   "LastUpdated": "2026-12-03T20:53:43Z",
+   "Owner": {
+    "Name": "Nobody",
+    "RealName": "Nobody in particular",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/Nobody",
+    "id": "Nobody",
+    "type": "user"
+   },
+   "Queue": {
+    "Name": "Webship site",
+    "_url": "http://127.0.0.1:18081/REST/2.0/queue/3",
+    "id": "3",
+    "type": "queue"
+   },
+   "Requestor": [
+    {
+     "Name": "requester",
+     "RealName": "Requester Test",
+     "_url": "http://127.0.0.1:18081/REST/2.0/user/requester",
+     "id": "requester",
+     "type": "user"
+    }
+   ],
+   "Status": "open",
+   "Subject": "Exported reports have no date",
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/2",
+   "id": "2",
+   "type": "ticket"
+  },
+  {
+   "LastUpdated": "2026-12-03T20:50:59Z",
+   "Owner": {
+    "Name": "developer",
+    "RealName": "Developer Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+    "id": "developer",
+    "type": "user"
+   },
+   "Queue": {
+    "Name": "Webship site",
+    "_url": "http://127.0.0.1:18081/REST/2.0/queue/3",
+    "id": "3",
+    "type": "queue"
+   },
+   "Requestor": [
+    {
+     "Name": "requester",
+     "RealName": "Requester Test",
+     "_url": "http://127.0.0.1:18081/REST/2.0/user/requester",
+     "id": "requester",
+     "type": "user"
+    }
+   ],
+   "Status": "open",
+   "Subject": "The login page does not keep the user name",
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/1",
+   "id": "1",
+   "type": "ticket"
+  },
+  {
+   "LastUpdated": "2026-12-03T20:50:58Z",
+   "Owner": {
+    "Name": "developer",
+    "RealName": "Developer Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+    "id": "developer",
+    "type": "user"
+   },
+   "Queue": {
+    "Name": "Webship site",
+    "_url": "http://127.0.0.1:18081/REST/2.0/queue/3",
+    "id": "3",
+    "type": "queue"
+   },
+   "Requestor": [
+    {
+     "Name": "owner",
+     "RealName": "Owner Test",
+     "_url": "http://127.0.0.1:18081/REST/2.0/user/owner",
+     "id": "owner",
+     "type": "user"
+    }
+   ],
+   "Status": "stalled",
+   "Subject": "The upload error page has no way back",
+   "_url": "http://127.0.0.1:18081/REST/2.0/ticket/4",
+   "id": "4",
+   "type": "ticket"
+  }
+ ],
+ "page": 1,
+ "pages": 1,
+ "per_page": 20,
+ "total": 4
+}

@@ -1,0 +1,17 @@
+{
+ "count": 1,
+ "items": [
+  {
+   "Content": "After a wrong password the user name field is empty again.",
+   "ContentType": "text/plain",
+   "Filename": "",
+   "_url": "http://127.0.0.1:18081/REST/2.0/attachment/1",
+   "id": "1",
+   "type": "attachment"
+  }
+ ],
+ "page": 1,
+ "pages": null,
+ "per_page": 20,
+ "total": null
+}

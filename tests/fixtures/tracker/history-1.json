@@ -1,0 +1,128 @@
+{
+ "count": 7,
+ "items": [
+  {
+   "Created": "2026-12-03T20:50:56Z",
+   "Creator": {
+    "Name": "requester",
+    "RealName": "Requester Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/requester",
+    "id": "requester",
+    "type": "user"
+   },
+   "Field": "",
+   "NewValue": "",
+   "OldValue": "",
+   "Type": "Create",
+   "_url": "http://127.0.0.1:18081/REST/2.0/transaction/140",
+   "id": "140",
+   "type": "transaction"
+  },
+  {
+   "Created": "2026-12-03T20:50:57Z",
+   "Creator": {
+    "Name": "developer",
+    "RealName": "Developer Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+    "id": "developer",
+    "type": "user"
+   },
+   "Field": "Owner",
+   "NewValue": "43",
+   "OldValue": "6",
+   "Type": "Set",
+   "_url": "http://127.0.0.1:18081/REST/2.0/transaction/143",
+   "id": "143",
+   "type": "transaction"
+  },
+  {
+   "Created": "2026-12-03T20:50:57Z",
+   "Creator": {
+    "Name": "developer",
+    "RealName": "Developer Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+    "id": "developer",
+    "type": "user"
+   },
+   "Field": "Owner",
+   "NewValue": "43",
+   "OldValue": "6",
+   "Type": "SetWatcher",
+   "_url": "http://127.0.0.1:18081/REST/2.0/transaction/144",
+   "id": "144",
+   "type": "transaction"
+  },
+  {
+   "Created": "2026-12-03T20:50:57Z",
+   "Creator": {
+    "Name": "developer",
+    "RealName": "Developer Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+    "id": "developer",
+    "type": "user"
+   },
+   "Field": "",
+   "NewValue": "",
+   "OldValue": "",
+   "Type": "Correspond",
+   "_url": "http://127.0.0.1:18081/REST/2.0/transaction/145",
+   "id": "145",
+   "type": "transaction"
+  },
+  {
+   "Created": "2026-12-03T20:50:57Z",
+   "Creator": {
+    "Name": "RT_System",
+    "RealName": "The RT System itself",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/RT_System",
+    "id": "RT_System",
+    "type": "user"
+   },
+   "Field": "Status",
+   "NewValue": "open",
+   "OldValue": "new",
+   "Type": "Status",
+   "_url": "http://127.0.0.1:18081/REST/2.0/transaction/147",
+   "id": "147",
+   "type": "transaction"
+  },
+  {
+   "Created": "2026-12-03T20:50:57Z",
+   "Creator": {
+    "Name": "developer",
+    "RealName": "Developer Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+    "id": "developer",
+    "type": "user"
+   },
+   "Field": "",
+   "NewValue": "",
+   "OldValue": "",
+   "Type": "Comment",
+   "_url": "http://127.0.0.1:18081/REST/2.0/transaction/148",
+   "id": "148",
+   "type": "transaction"
+  },
+  {
+   "Created": "2026-12-03T20:50:59Z",
+   "Creator": {
+    "Name": "developer",
+    "RealName": "Developer Test",
+    "_url": "http://127.0.0.1:18081/REST/2.0/user/developer",
+    "id": "developer",
+    "type": "user"
+   },
+   "Field": "ReferredToBy",
+   "NewValue": "fsck.com-rt://example.com/ticket/5",
+   "OldValue": "",
+   "Type": "AddLink",
+   "_url": "http://127.0.0.1:18081/REST/2.0/transaction/188",
+   "id": "188",
+   "type": "transaction"
+  }
+ ],
+ "page": 1,
+ "pages": 1,
+ "per_page": 50,
+ "total": 7
+}
