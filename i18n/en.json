@@ -1,0 +1,14 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site (a service of a generic project), or with `--runtime docker`, `podman` or `kubernetes` at the address the runtime gives it. Its container runs as the project's user, capped at 1 GB; its settings (RT_SiteConfig.pm) and its var/ are in the project folder, and its one database holds its attachments, so the row's Backup and Import serve it.",
+  "` points the dashboard's Request Tracker at the site as that account (a new auth token in the plugin's settings, never shown, in the place of its earlier one; the dashboard sends it in the Authorization header of REST2 requests, never in a URL).",
+  "` sets up webship-js with the Request Tracker step pack; `--run` runs the suite.",
+  "`bash cmd-request-tracker-project.sh",
+  "`bash cmd-tools-request-tracker-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "and `--connect",
+  "on DDEV at https://",
+  "Request Tracker",
+  "Request Tracker refused the auth token (401): connect again with the site's tool (--connect",
+  "RT"
+]
