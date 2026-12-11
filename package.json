@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-request-tracker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Request Tracker (RT) for Webship Workspace: the builder (`cmd-request-tracker-project.sh`, a site of the open-source ticket tracking system from its code at a pinned commit, in an image the plugin builds once per container engine, on the project's own MariaDB, in containers: DDEV by default, Docker Compose, Podman and Kubernetes too, with the default accounts in their groups, sample queues and their tickets) and its tool in every sites folder, the Request Tracker step pack wired into the testing setup, the tickets of an RT as work items of the tracker family (list, read, analyze, and do the work with the workspace's AI CLI on a branch; replies, comments, statuses, owners and new tickets after a person's click, writes off by default, over REST2 with the auth token in a header), and its AI items in their folders.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
@@ -113,7 +113,7 @@
     }
   },
   "dependencies": {
-    "@webship.co/workspace-tracker": "^1.0.2"
+    "@webship.co/workspace-tracker": "^1.0.3"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
