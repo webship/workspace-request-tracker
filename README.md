@@ -197,6 +197,10 @@ steps (`Webship site`), the users registry (`owner`, `developer`, `requester`, `
 | Prompt | `request-tracker-build-and-test` | Build a site and prove it with its first feature |
 | Prompt | `request-tracker-issue-to-branch` | Work a ticket on a branch |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). Request Tracker itself is GPL-2.0: the builder fetches its code and builds its image on your
